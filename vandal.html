@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Vandal Wear | Urban Streetwear</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+    body{background:#0f0f0f;color:#f5f5f5}
+    a{text-decoration:none;color:inherit}
+
+    header{
+      background:#000;
+      padding:20px 30px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:28px;
+      letter-spacing:2px;
+    }
+
+    header span{color:#ff2e2e}
+
+    nav a{
+      margin-left:20px;
+      font-size:14px;
+      color:#ccc;
+    }
+
+    .hero{
+      padding:90px 20px;
+      text-align:center;
+      background:linear-gradient(135deg,#111,#1c1c1c);
+    }
+
+    .hero h2{font-size:48px;margin-bottom:20px}
+    .hero p{max-width:700px;margin:auto;color:#bbb;font-size:18px}
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      background:#ff2e2e;
+      padding:14px 30px;
+      color:#fff;
+      font-weight:bold;
+      border:none;
+      cursor:pointer;
+    }
+
+    section{
+      padding:70px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    section h3{
+      text-align:center;
+      font-size:32px;
+      margin-bottom:40px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#151515;
+      border-radius:8px;
+      overflow:hidden;
+    }
+
+    .card img{
+      width:100%;
+      height:280px;
+      background:#222;
+      object-fit:cover;
+    }
+
+    .card .info{
+      padding:18px;
+    }
+
+    .price{color:#ff2e2e;margin:10px 0}
+
+    footer{
+      background:#000;
+      padding:35px;
+      text-align:center;
+      color:#777;
+      font-size:14px;
+    }
+
+    .payments span{
+      display:inline-block;
+      margin:8px;
+      padding:8px 14px;
+      border:1px solid #333;
+      border-radius:4px;
+      font-size:12px;
+    }
+
+    .lang{
+      cursor:pointer;
+      font-size:12px;
+      margin-left:15px;
+      color:#ff2e2e;
+    }
+  </style>
+
+  <script>
+    function switchLang(lang){
+      document.querySelectorAll("[data-es]").forEach(el=>{
+        el.innerText = el.getAttribute("data-"+lang);
+      });
+    }
+  </script>
+</head>
+
+<body>
+
+<header>
+  <h1>VANDAL <span>WEAR</span></h1>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#art">Art</a>
+    <a href="#pay">Payments</a>
+    <span class="lang" onclick="switchLang('es')">ES</span>
+    <span class="lang" onclick="switchLang('en')">EN</span>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2 data-es="Streetwear sin reglas" data-en="Streetwear with no rules">
+    Streetwear sin reglas
+  </h2>
+  <p data-es="Marca urbana inspirada en el graffiti, la cultura callejera y la rebeldía."
+     data-en="Urban brand inspired by graffiti, street culture and rebellion.">
+     Marca urbana inspirada en el graffiti, la cultura callejera y la rebeldía.
+  </p>
+  <a href="#shop" class="btn">SHOP NOW</a>
+</div>
+
+<section id="shop">
+  <h3 data-es="Colección Vandal Wear" data-en="Vandal Wear Collection">Colección Vandal Wear</h3>
+
+  <div class="grid">
+
+    <div class="card">
+      <img alt="">
+      <div class="info">
+        <h4>Camiseta Vandal Wear</h4>
+        <div class="price">29,99 €</div>
+        <p>Graffiti street logo</p>
+        <a class="btn" href="#">Comprar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img alt="">
+      <div class="info">
+        <h4>Hoodie Vandal Wear</h4>
+        <div class="price">59,99 €</div>
+        <p>Oversize dark style</p>
+        <a class="btn" href="#">Comprar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img alt="">
+      <div class="info">
+        <h4>Cargo Pants Vandal</h4>
+        <div class="price">64,99 €</div>
+        <p>Urban tactical pants</p>
+        <a class="btn" href="#">Comprar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img alt="">
+      <div class="info">
+        <h4>Gorra Vandal Wear</h4>
+        <div class="price">24,99 €</div>
+        <p>Minimal street cap</p>
+        <a class="btn" href="#">Comprar</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="art">
+  <h3 data-es="Arte Vandal Wear" data-en="Vandal Wear Art">Arte Vandal Wear</h3>
+
+  <div class="grid">
+
+    <div class="card">
+      <img alt="">
+      <div class="info">
+        <h4>Graffiti Digital I</h4>
+        <div class="price">49 €</div>
+        <p>Arte urbano digital</p>
+        <a class="btn" href="#">Comprar arte</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img alt="">
+      <div class="info">
+        <h4>Urban Rebel II</h4>
+        <div class="price">69 €</div>
+        <p>Edición limitada</p>
+        <a class="btn" href="#">Comprar arte</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="pay">
+  <h3 data-es="Pagos y Envíos" data-en="Payments & Shipping">Pagos y Envíos</h3>
+
+  <div style="text-align:center">
+    <p data-es="Aceptamos pagos con criptomonedas y tarjeta"
+       data-en="We accept crypto and card payments">
+       Aceptamos pagos con criptomonedas y tarjeta
+    </p>
+
+    <div class="payments">
+      <span>USDT</span>
+      <span>BTC</span>
+      <span>ETH</span>
+      <span>Visa</span>
+      <span>Mastercard</span>
+    </div>
+
+    <p style="margin-top:20px">
+      Envíos automáticos vía dropshipping.  
+      Tú no gestionas nada.
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Vandal Wear — vandalwear.com  
+  <br>Street Culture · Crypto Ready · No Rules
+</footer>
+
+</body>
+</html>
